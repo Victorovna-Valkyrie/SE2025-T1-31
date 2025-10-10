@@ -1,0 +1,9 @@
+双击OllamaSetup.exe安装，安装好了，右下角设置为以下模型路径，盘符根据实际情况处理
+
+E:\llm\models
+
+
+
+对话只可以选择 qwen3-4b和qwen3-1.7b
+
+
